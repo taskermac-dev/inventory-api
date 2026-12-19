@@ -1,6 +1,6 @@
 {
   "repo": "inventory-api",
-  "branch": "main",
+  "branch": "master",
   "coverage_pct": 90.0,
   "lines_to_cover": 10,
   "uncovered_lines": 1,
