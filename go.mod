@@ -1,3 +1,3 @@
-module github.com/taskermac-dev/demo-go-generated-good
+module github.com/taskermac-dev/inventory-api
 
 go 1.27

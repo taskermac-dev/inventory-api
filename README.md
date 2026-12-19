@@ -1,4 +1,4 @@
-# demo-go-generated-good
+# inventory-api
 
 A single Go module whose **generated code is already correctly excluded**:
 
